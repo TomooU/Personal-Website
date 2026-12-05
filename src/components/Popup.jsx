@@ -1,10 +1,16 @@
-export function Popup() {
+import React from 'react'
+import { useState } from 'react';
 
-const 
+export function Popup(props) {
 
-    return(
-    <>
-  
-    </>    
-    );
+
+    return(props.trigger) ? (
+        <div className="Popup">
+            <div className="popup-inner">
+                <button className="close-btn" onClick={() => props.setTrigger(false)}
+                    >close</button>
+                    { props.children }
+            </div>
+        </div>
+    ) : "";
 }

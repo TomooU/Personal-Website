@@ -9,16 +9,15 @@ import { Layout } from './Layout';
 
 function App() {
     return (
-  <HashRouter>
-    <Routes>
-      <Route element={<Layout/>}>
-        <Route path="/" element={<Home />} />
-        <Route path="/Projects" element={<Projects />} />
-        <Route path="/Tasks" element={<Tasks />} />
-      </Route>
-    </Routes>
-  </HashRouter>
-
+    <HashRouter>
+      <Routes>
+        <Route element={<Layout/>}>    
+          <Route path="/" element={<Home />} />
+          <Route path="/Projects" element={<Projects />} />
+          <Route path="/Tasks" element={<Tasks />} />
+        </Route>
+      </Routes>
+    </HashRouter>
     );
 }
 
