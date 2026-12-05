@@ -2,7 +2,7 @@ import './styles/App.css';
 
 import { HashRouter, Routes, Route } from 'react-router';
 
-import { Home } from './pages/home';
+import { Home } from './pages/Home';
 import { Projects } from './pages/Projects';
 
 function App() {
@@ -10,9 +10,10 @@ function App() {
   <HashRouter>
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/projects" element={<Projects />} />
+      <Route path="/Projects" element={<Projects />} />
     </Routes>
   </HashRouter>
+
     );
 }
 

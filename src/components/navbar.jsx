@@ -1,14 +1,11 @@
-function navbar() {
+import { Link } from "react-router"
+
+export function Navbar() {
 
     return(
     <>
-    <nav className="navbar">
-        <a href="E&P.html" class="navbar_links">Ethics and Privacy</a>
-        <a href="Troubleshooting.html" class="navbar_links">Troubleshooting</a>
-        <a href="LoginPage.html"> Register </a>
-        </nav>
+    <Link to="/">Home</Link>
+    <Link to="/projects">Projects</Link>
     </>    
-    )
+    );
 }
-
-export default navbar
