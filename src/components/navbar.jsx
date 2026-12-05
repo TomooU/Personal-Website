@@ -4,8 +4,17 @@ export function Navbar() {
 
     return(
     <>
-    <Link to="/">Home</Link>
-    <Link to="/projects">Projects</Link>
+    <Link to="/">
+        <button>Home</button>
+    </Link>
+
+    <Link to="/projects">
+        <button>Projects</button>
+    </Link>
+    
+    <Link to="/Tasks">
+    <button>Tasks</button>
+    </Link>
     </>    
     );
 }
